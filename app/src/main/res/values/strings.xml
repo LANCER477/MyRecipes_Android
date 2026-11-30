@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CookMate</string>
+    <string name="app_tagline">Розумна книга рецептів</string>
+    <string name="splash_loading">Готуємо кухню…</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_recipes">Рецепти</string>
+    <string name="nav_favorites">Обране</string>
+    <string name="nav_shopping">Покупки</string>
+    <string name="nav_settings">Налаштування</string>
+
+    <!-- Home / Recipes Screen -->
+    <string name="home_greeting">Що приготуємо сьогодні?</string>
+    <string name="search_placeholder">Пошук рецептів або інгредієнтів…</string>
+    <string name="btn_surprise_me">Мені пощастить!</string>
+    <string name="surprise_banner_subtitle">Випадкова ідея страви за один клік</string>
+    <string name="category_all">Усі</string>
+    <string name="category_breakfast">Сніданки</string>
+    <string name="category_main">Основні</string>
+    <string name="category_soup">Супи</string>
+    <string name="category_dessert">Десерти</string>
+    <string name="section_featured">Популярні рецепти</string>
+    <string name="section_found_count">Знайдено: %1$d</string>
+    <string name="minutes_short">%1$d хв</string>
+    <string name="kcal_short">%1$d ккал</string>
+    <string name="servings_label">Порцій: %1$d</string>
+    <string name="empty_search_title">Нічого не знайдено</string>
+    <string name="empty_search_subtitle">Спробуйте змінити пошуковий запит або обрати іншу категорію</string>
+    <string name="btn_reset_filters">Скинути фільтри</string>
+
+    <!-- Recipe Quick Preview / Surprise Dialog -->
+    <string name="dialog_surprise_title">Ідея для вас!</string>
+    <string name="dialog_ingredients_title">Інгредієнти</string>
+    <string name="dialog_add_to_shopping">До списку покупок</string>
+    <string name="dialog_close">Закрити</string>
+    <string name="dialog_another_idea">Ще ідея</string>
+    <string name="added_to_shopping_msg">Інгредієнти додано до списку покупок</string>
+
+    <!-- Favorites Screen -->
+    <string name="favorites_title">Обрані рецепти</string>
+    <string name="favorites_empty_title">Тут поки порожньо</string>
+    <string name="favorites_empty_subtitle">Натискайте на сердечко в рецептах, щоб зберігати улюблені страви під рукою</string>
+    <string name="favorites_go_explore">Перейти до рецептів</string>
+    <string name="cd_favorite">Додати в обране</string>
+
+    <!-- Shopping List Screen -->
+    <string name="shopping_title">Список покупок</string>
+    <string name="shopping_input_hint">Додати продукт (напр. Томати 300 г)</string>
+    <string name="shopping_add_btn">Додати</string>
+    <string name="shopping_clear_checked">Очистити куплені</string>
+    <string name="shopping_empty_title">Список покупок порожній</string>
+    <string name="shopping_empty_subtitle">Додайте потрібні інгредієнти вручну або прямо з картки рецепта</string>
+    <string name="shopping_progress">Куплено %1$d з %2$d</string>
+    <string name="shopping_error_empty">Введіть назву продукту</string>
+    <string name="cd_delete">Видалити</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Налаштування</string>
+    <string name="settings_appearance">Зовнішній вигляд</string>
+    <string name="settings_theme_label">Тема застосунку</string>
+    <string name="theme_system">Системна</string>
+    <string name="theme_light">Світла</string>
+    <string name="theme_dark">Темна</string>
+    <string name="settings_language">Мова інтерфейсу</string>
+    <string name="lang_uk">Українська</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+    <string name="settings_about">Про застосунок</string>
+    <string name="settings_version">Версія 1.0 (Етап 1 — База та Lottie)</string>
+    <string name="settings_roadmap_title">Наступні етапи проєкту</string>
+    <string name="settings_roadmap_desc">• Підключення TheMealDB REST API (Retrofit)\n• Локальна БД Room для обраних і власних рецептів\n• Таймер готування з Notification та PendingIntent</string>
+    <string name="settings_replay_splash">Переглянути стартову Lottie-анімацію</string>
+
+    <!-- Sample Recipes (Step 1 Preview Data) -->
+    <string name="recipe_1_title">Борщ український класичний</string>
+    <string name="recipe_1_desc">Насичений ароматний борщ із буряком, капустою, картоплею та часниковою заправкою.</string>
+    <string name="recipe_2_title">Сирники з ваніллю та ягодами</string>
+    <string name="recipe_2_desc">Ніжні золотисті сирники з домашнього кисломолочного сиру, подаються зі сметаною.</string>
+    <string name="recipe_3_title">Паста Карбонара</string>
+    <string name="recipe_3_desc">Італійська класика: спагеті аль денте, хрусткий бекон, пармезан і кремовий соус.</string>
+    <string name="recipe_4_title">Курка теріякі з рисом</string>
+    <string name="recipe_4_desc">Соковите куряче філе у глазурі теріякі з кунжутом, зеленою цибулею та рисом басматі.</string>
+    <string name="recipe_5_title">Шоколадний фондан</string>
+    <string name="recipe_5_desc">Французький десерт із тонкою скоринкою та гарячою рідкою шоколадною серединкою.</string>
+    <string name="recipe_6_title">Шакшука з фетою</string>
+    <string name="recipe_6_desc">Яйця, томлені у пряному томатному соусі з солодким перцем, зірою та сиром фета.</string>
+</resources>
